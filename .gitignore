@@ -1,0 +1,13 @@
+.env
+
+# database
+*.db
+
+# virtual environments
+venv/
+env/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
